@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "name": "Ivy Lin",
+      "title": "Toy Room",
+      "url": "https://il2618-hash.github.io/CCLab/project-b-prototype/main.html",
+      "description": "This project uses p5js to create an interactive webpage where users get to interact with my Toy Room. In this room, you will find many memories from the 00s to 10s. "
+    },
+    {
+      "name": "Ava",
+      "title": "Ava's Little Moments",
+      "url": "https://akp7969-ops.github.io/CCL/project-b/",
+      "description": "Wonder if you'll be remembered? Collect the little moments hanging from my tree: from your first day of high school to your first day of college, come along as I unfold my story, one memory at a time."
+    },
+    {
+      "name": "Zhanke Angsar",
+      "title": "Between here and home",
+      "url": "https://yumzo.github.io/prjA/project-b",
+      "description": "Let the stars remember your journey for eternity."
+    },
+    {
+      "name": "Amara Jagana",
+      "title": "A Trip Down Memory Lane",
+      "url": "https://amaraj4.github.io/CCL/memory-lane ",
+      "description": "An interactive experience that explores how everyday moments become lasting memories. Through photographs, personal stories, and sound, users can revisit moments and discover the stories behind them."
+    },
+    {
+      "name": "Erin Dong",
+      "title": "We Are Alone",
+      "url": "https://starryeons.github.io/CC-Lab/project-b/main.html ",
+      "description": "An interactive archive of various pieces of internet. The website changes as you interact with it and use the AI more. "
+    },
+    {
+      "name": "Aric",
+      "title": "Sky That Remembers",
+      "url": "https://ayc8133-dotcom.github.io/CCLAB_CODE/project-b-f26/",
+      "description": "Imagine a thousand years into the future where humans have vacated planet Earth due to it becoming uninhabitable and colonized the solar system instead. Sky That Remembers is a digital archive aimed at preserving Earth’s natural beauty for future generations that may not get to enjoy them anymore.\n"
+    },
+    {
+      "name": "Luna Wang",
+      "title": "The sky we looked at",
+      "url": "https://baimaoqiuqiu.github.io/CCLAB/project-b/",
+      "description": "It is an interactive website about wonder in a mapped universe. The work asks a simple question: If we know everything in the universe, will we still look up and imagine?"
+    },
+    {
+      "name": "Shruthi S",
+      "title": "Processing - Fee",
+      "url": "https://shruth11.github.io/processing-fee/",
+      "description": "Emulate Film Photography on a Laptop. You develop how it looks by mixing four chemicals yourself."
+    }
+  ]
+}
