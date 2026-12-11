@@ -3,7 +3,7 @@
     {
       "name": "Ivy Lin",
       "title": "Toy Room",
-      "url": "https://il2618-hash.github.io/CCLab/project-b-prototype/main.html",
+      "url": "https://il2618-hash.github.io/CCLab/project-b-prototype/",
       "description": "This project uses p5js to create an interactive webpage where users get to interact with my Toy Room. In this room, you will find many memories from the 00s to 10s. "
     },
     {
@@ -27,8 +27,8 @@
     {
       "name": "Erin Dong",
       "title": "We Are Alone",
-      "url": "https://starryeons.github.io/CC-Lab/project-b/main.html ",
-      "description": "An interactive archive of various pieces of internet. The website changes as you interact with it and use the AI more. "
+      "url": "https://starryeons.github.io/CC-Lab/project-b/",
+      "description": "An author's archive of his findings on the internet and life in 2056, in a world which has been taken over by AI."
     },
     {
       "name": "Aric",
@@ -47,6 +47,30 @@
       "title": "Processing - Fee",
       "url": "https://shruth11.github.io/processing-fee/",
       "description": "Emulate Film Photography on a Laptop. You develop how it looks by mixing four chemicals yourself."
+    },
+    {
+      "name": "Karanjot Singh",
+      "title": "Mission 3026, NikoGaia",
+      "url": "https://ks8577-art.github.io/creative_coding_lab_projects/nikogaia/",
+      "description": "You are trapped in this realistic fiction horror website game, which takes place 1000 years in the future. Fix the software and escape before they discover who you really are, and discover more about the events that happened over the past 1000 years."
+    },
+    {
+      "name": "Didar Galiden",
+      "title": "Will It Float?",
+      "url": "https://didar570kz.github.io/cclab/project-b/main.html",
+      "description": "An interactive ocean where viewers launch paper boats carrying my classmates’ questions toward the year 3026. Big, complicated questions sink in the storms of time, while simple comments about Shanghai reach the future, because simple things sometimes say more."
+    },
+    {
+      "name": "Anu's  Archive ",
+      "title": "Anu's Archive ",
+      "url": "https://nb4494-png.github.io/CCLAB/Project-B/",
+      "description": "Ever wondered what someone’s life looks like through the places and traditions they love most? Anu's Archive invites you to explore an interactive collection of my birthplace, cultural heritage, favorite festivals, and personal memories."
+    },
+    {
+      "name": "samira ",
+      "title": "Being Written",
+      "url": "https://sz5259-bit.github.io/CCLab/project-b-prototype/",
+      "description": "A portal where users can rediscover the beauty of writing by hand and experience the process of creating something through their own movements. "
     }
   ]
 }
